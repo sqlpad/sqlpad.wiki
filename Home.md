@@ -37,4 +37,9 @@ Users should be able to reset their password if forgotten. The traditional solut
 
 User access should be driven by role. This should remain simple, but perhaps allow for more distinction beyond admin and not-admin. (Perhaps non-admin is broken up into query-editor and query-viewer, for example).
 
+### Query UIs: Query list and editor
+
+Tighten up UI for listing of queries. Details/mock to be provided at later time.
+
+
 
