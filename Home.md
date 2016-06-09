@@ -12,7 +12,16 @@ SqlPad will likely not adopt a dashboard use case. If you're looking for open-so
 
 ## Roadmap
 
-Over Summer 2016 there will be a focused effort on cleaning up SqlPad. This will involve cleaning up the user experience and building out already-requested missing-features (such as sending email, resetting passwords). During this time front-end javascript will be modernized to utilize React. This will be done gradually and primarily involve client-side development.
+Over Summer 2016 there will be a focused effort on cleaning up SqlPad. This will involve cleaning up the user experience and building out already-requested missing-features (such as sending email, resetting passwords). 
+
+
+### React
+
+During this time front-end javascript will be modernized to utilize React. This will be done gradually and primarily involve client-side development. The current "components" built with jQuery should be rethought following react convention.
+
+Since the react ecosystem can be quite overwhelming, and SqlPad is focused on simplicity, try to avoid adding extra react-stuff if it isn't entirely necessary. For example, try to make an effort to introduce flux/redux unless it *really* simplifies the underlying code base. 
+
+Community-built react components are okay however, and preferred whenever possible. 
 
 
 ### Configuration UI
