@@ -12,7 +12,7 @@ SqlPad will likely not adopt a dashboard use case. If you're looking for open-so
 
 ## Roadmap
 
-Over Summer 2016 there will be a focused effort on cleaning up SqlPad. This will involve cleaning up the user experience and building out already-requested missing-features (such as sending email, resetting passwords). 
+Over summer 2016 there will be a focused effort on cleaning up SqlPad. This will involve cleaning up the user experience and building out already-requested missing-features (such as sending email, resetting passwords). 
 
 
 ### React
@@ -37,6 +37,18 @@ All configurable items in SqlPad should be recorded in a file to be processed pr
 - example for reference
 
 With this information a more formal config admin page can be created. Ideally the application will inform the end user of all config points available and eliminate the need to consult documentation or dig through release notes or commit history.
+
+
+### Configuration Consolidation 
+
+Currently there are 3 ways of setting config values in Sqlpad - the UI, cli flags, and environment variables.
+
+It'd be great if all 3 methods could accept the same config key/value setting where appropriate.
+
+Env variables would have the format SQLPAD_CONFIGKEYNAME. SqlPad command line flag --CONFIGKEYNAME should be honored as well.
+
+Existing config key/values that don't fit the convention should be honored, with a deprecation warning given to end user.
+
 
 ### User Management
 
