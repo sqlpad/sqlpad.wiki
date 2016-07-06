@@ -10,7 +10,7 @@ Installation should always be as simple as npm install -g. The standard installa
 
 SqlPad will likely not adopt a dashboard use case. If you're looking for open-source dashboard software, check out [Re:dash](http://redash.io/) or [Metabase](http://www.metabase.com/).
 
-## Roadmap
+## v2 Roadmap
 
 Over summer 2016 there will be a focused effort on cleaning up SqlPad. This will involve cleaning up the user experience and building out already-requested missing-features (such as sending email, resetting passwords). 
 
