@@ -12,55 +12,36 @@ SqlPad will likely not adopt a dashboard use case. If you're looking for open-so
 
 ## v2 Roadmap
 
-Over summer 2016 there will be a focused effort on cleaning up SqlPad. This will involve cleaning up the user experience and building out already-requested missing-features (such as sending email, resetting passwords). 
+What's left before the v2 release? 
 
 
-### React
+### Route cleanup
 
-During this time front-end javascript will be modernized to utilize React. This will be done gradually and primarily involve client-side development. The current "components" built with jQuery should be rethought following react convention.
-
-Since the react ecosystem can be quite overwhelming, and SqlPad is focused on simplicity, try to avoid adding extra react-stuff if it isn't entirely necessary. For example, try to make an effort to introduce flux/redux unless it *really* simplifies the underlying code base. 
-
-Community-built react components are okay however, and preferred whenever possible. 
+API routes should strive to follow the convention defined in the patterns page. It's nothing strict, but helps with expectations for future maintenance and feature additions.
 
 
-### Configuration UI
+### React cleanup
 
-All configurable items in SqlPad should be recorded in a file to be processed programatically. In this file each config item would potentially specify the following: 
+While the front-end has been rewritten with React components, it is somewhat rough. This should be organized and components better defined. 
 
-- name
-- description
-- where the config is applied (env, cli parameter, config admin page)
-- default value if not applied
-- value type
-- list of value options if applicable
-- example for reference
+Not really sure what to do with styling either. 
 
-With this information a more formal config admin page can be created. Ideally the application will inform the end user of all config points available and eliminate the need to consult documentation or dig through release notes or commit history.
+Plan on this being an iterative process.
 
 
-### Configuration Consolidation 
+### Database Drivers for presto and volt
 
-Currently there are 3 ways of setting config values in Sqlpad - the UI, cli flags, and environment variables.
-
-It'd be great if all 3 methods could accept the same config key/value setting where appropriate.
-
-Env variables would have the format SQLPAD_CONFIGKEYNAME. SqlPad command line flag --CONFIGKEYNAME should be honored as well.
-
-Existing config key/values that don't fit the convention should be honored, with a deprecation warning given to end user.
+These databases have pure javascript drivers which is great. 
 
 
-### User Management
+### Ability to send email & reset password 
 
-If email is set up, SqlPad should email a user when they have been added to a SqlPad instance. 
-
-Users should be able to reset their password if forgotten. The traditional solution via forgot password email should be supported. A workaround should also be available for those without email setup. 
-
-User access should be driven by role. This should remain simple, but perhaps allow for more distinction beyond admin and not-admin. (Perhaps non-admin is broken up into query-editor and query-viewer, for example).
-
-### Query UIs: Query list and editor
-
-Tighten up UI for listing of queries. Details/mock to be provided at later time.
+Assuming things are configured to allow it.
 
 
+### User roles (viewer / public)
+
+Instead of just admin and not-admin, users should be given a predefined role. In mind these would be admin, editor, and viewer. 
+
+Admins are like today's admins, and editors are like today's non-admins. Viewers would simply be read-only users that can go in and run a query and view the results. All the inputs would be disabled. 
 
