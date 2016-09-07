@@ -15,11 +15,6 @@ SqlPad will likely not adopt a dashboard use case. If you're looking for open-so
 What's left before the v2 release? 
 
 
-### Route cleanup
-
-API routes should strive to follow the convention defined in the patterns page. It's nothing strict, but helps with expectations for future maintenance and feature additions.
-
-
 ### React cleanup
 
 While the front-end has been rewritten with React components, it is somewhat rough. This should be organized and components better defined. 
