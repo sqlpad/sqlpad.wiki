@@ -20,8 +20,8 @@ npm scripts are used to manage commonly run tasks during development
 
 To generate test coverage, you may run ```npm run coverage```. Istanbul test coverage is not run during ```npm test``` since it takes a bit more time. 
 
-```npm run bundle``` will run browserify and bundle client js files for production deployment. 
+```npm run build``` will run browserify and bundle client js files for production deployment. 
 
-```npm run bundle-dev``` will run the bundle script, but tailored for development purposes. The process will stay running, and re-bundle js files on any file changes. React is left in development mode, and source maps are also generated. 
+```npm run build-dev``` will run the bundle script, but tailored for development purposes. The process will stay running, and re-bundle js files on any file changes. React is left in development mode, and source maps are also generated. 
 
 If ```npm start``` does not fit your use case, you may want to consider running server.js directly. You should be able to substitute the ```sqlpad --whatever --flags``` with ```node server.js --whatever --flags``` and things work just fine.
