@@ -2,12 +2,9 @@ To work on sqlpad, clone or download repo and run ```npm install``` inside the r
 
 Quick overview of the sqlpad stack as of v2.1.x:
 
-- express web server
-- nedb for local embedded database
-- front-end spa in react
-- forked react-scripts bundles client-side js files together
-- modern javascript preprocessing
-- mocha, chai, and istanbul for testing
+- Backend: Node.js with express. Data stored in nedb, a local/embedded/in-memory database.
+- Frontend: React, bundled by a forked react-scripts.
+- mocha, chai, and istanbul set up for testing, but testing remains light.
 
 ## Development Scripts
 
