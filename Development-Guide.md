@@ -21,3 +21,39 @@ If ```npm start``` does not fit your use case, you may want to consider running 
 ```npm test``` will run mocha tests defined in /test
 
 To generate test coverage, you may run ```npm run coverage```. Istanbul test coverage is not run during ```npm test``` since it takes a bit more time. 
+
+Note - Ideally these would be followed when possible and any old code not following it should be updated. 
+
+## Project structure
+
+### ./routes
+
+Routes for a given resource should be located in a file named after the resource in the routes folder. Routes that handle JSON fetch requests from the front-end application should fall under the /api/ path, and follow the typical restish pattern: 
+
+```
+create → POST    /api/resource
+read   → GET     /api/resource[/id]
+update → PUT     /api/resource/id
+delete → DELETE  /api/resource/id
+```
+
+JSON api route payloads should put its data in an object corresponding to the resource being requested. If an error or exception occurs on the server, an end-user friendly message should be returned to under the error key. The technical error should be logged to the server console.
+
+### ./middleware
+
+Contains middleware related functions and setup should be placed in the middleware folder. Where and how each of them are used will likely depend on the middleware.
+
+
+### ./resources
+
+Any text resources/fixtures that need to be used elsewhere in the application can be put in the resources folder. So far this includes things like cli help text, config-items.toml, and sql files.
+
+
+### ./models
+
+Any interaction with nedb instances now goes through defined models. The models with database access usually follow a pattern inspired by this blog post which in turn is inspired by mongoose models: http://timjrobinson.com/how-to-structure-your-nodejs-models-2/
+
+
+### ./lib (misc utility functions)
+
+The lib folder is sort of a junk drawer for functions and other misc utils. 
