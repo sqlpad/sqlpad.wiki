@@ -56,4 +56,4 @@ Any interaction with nedb instances now goes through defined models. The models 
 
 ### ./lib (misc utility functions)
 
-The lib folder is sort of a junk drawer for functions and other misc utils. 
+A directory for misc utility functions.
