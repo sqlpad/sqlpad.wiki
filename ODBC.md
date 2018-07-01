@@ -1,4 +1,4 @@
-With version 2.6.2, SQLPad has optional support for ODBC connections. 
+With version 2.7.0, SQLPad has optional support for ODBC connections. 
 
 To enable this support, your setup must meet the [odbc](https://www.npmjs.com/package/odbc) module requirements, as well as the requirements for building native modules in node.js via [node-gyp](https://github.com/nodejs/node-gyp).
 
