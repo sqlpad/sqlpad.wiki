@@ -6,6 +6,12 @@ When odbc can successfully build, an odbc option should be available on the conn
 
 An initial default query (using SQL standard INFORMATION_SCHEMA) has been provided to pull the schema from your odbc connection, but it may not work with the database you are using, and you may need to provide an alternate query.
 
+## Debian / Ubuntu packages
+
+To install dependencies issue:
+
+    sudo apt-get install g++ make python-dev nodejs-dev node-gyp unixodbc-dev 
+
 ## DBMS Specific notes
 
 ### Actian X/Vector/Ingres
