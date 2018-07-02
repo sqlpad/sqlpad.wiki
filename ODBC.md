@@ -5,3 +5,23 @@ To enable this support, your setup must meet the [odbc](https://www.npmjs.com/pa
 When odbc can successfully build, an odbc option should be available on the connections page. 
 
 An initial default query (using SQL standard INFORMATION_SCHEMA) has been provided to pull the schema from your odbc connection, but it may not work with the database you are using, and you may need to provide an alternate query.
+
+## DBMS Specific notes
+
+### Actian X/Vector/Ingres
+
+See https://gist.github.com/clach04/b71a69bff18436f6d3d0bb98b9ec74b7
+
+### SQLite3
+
+The tests suite for SQLPad uses SQLite3. To use sqlite, ensure the sqlite ODBC driver is installed. When creating the connection in the admin interface for Database sql to lookup schema enter:
+
+    SELECT 'dba' as table_schema, name as table_name, 'unknown' as column_name, 'unknown' as data_type FROM sqlite_master WHERE type = 'table';
+
+NOTE column information is not available for sqlite3 when querying system catalogs.
+
+For the connection string enter:
+
+    Driver={SQLite3};Database=/tmp/mydb.sqlite3
+
+
