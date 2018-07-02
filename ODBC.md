@@ -28,4 +28,4 @@ For the connection string enter:
 
     Driver={SQLite3};Database=/tmp/mydb.sqlite3
 
-
+NOTE this sample uses a connection string. DSNs can be used but they are not required, there is no need to edit any ODBC config files for UnixODBC.
