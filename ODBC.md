@@ -14,7 +14,11 @@ See https://gist.github.com/clach04/b71a69bff18436f6d3d0bb98b9ec74b7
 
 ### SQLite3
 
-The tests suite for SQLPad uses SQLite3. To use sqlite, ensure the sqlite ODBC driver is installed. When creating the connection in the admin interface for Database sql to lookup schema enter:
+The tests suite for SQLPad uses SQLite3. To use sqlite, ensure the sqlite ODBC driver is installed, under Debian/Ubuntu issue:
+
+    sudo apt-get install libsqliteodbc
+
+When creating the connection in the admin interface for Database sql to lookup schema enter:
 
     SELECT 'dba' as table_schema, name as table_name, 'unknown' as column_name, 'unknown' as data_type FROM sqlite_master WHERE type = 'table';
 
