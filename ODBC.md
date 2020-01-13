@@ -12,6 +12,20 @@ To install dependencies issue:
 
     sudo apt-get install g++ make python-dev nodejs-dev node-gyp unixodbc-dev 
 
+## macOS setup (for testing unixodbc)
+
+* Install homebrew and required dependencies for node-gyp
+* Install sqliteodbc driver (used for testing) `brew install sqliteodbc`
+* Find odbc files running following command `odbcinst -j`. It may be `/usr/local/etc/odbc.ini`
+* Edit preferred INI file (system or user) to add following (path to SQLite3 driver may be different - confirm location your location)
+  ```ini
+  [SQLite3]
+  Driver     = /usr/local/lib/libsqlite3odbc.so
+  Database   = /tmp/tmp_sqlpad.db
+  ```
+* Install driver by running `odbcinst -i -d -l -f  /path/to/ini/file`
+
+
 ## DBMS Specific notes
 
 ### Actian X/Vector/Ingres
