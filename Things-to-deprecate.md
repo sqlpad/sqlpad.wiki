@@ -17,3 +17,9 @@ Things to maybe deprecate maybe and why.
     * Current creative workarounds in place to make this a config-level change as opposed to a build-step change
     * front-end code splitting does not work as module loading calls are incorrect
     * Removing this simplifies the build step and related code
+* `tableChartLinksRequireAuth`
+  * Allowed accessing table/chart only pages without authentication if disabled
+  * Why deprecate?
+    * Implementing this exposes certain APIs to be widely open, for all queries.
+    * It will be easier to maintain routes securely when removed
+    * A special sharing link can be implemented in place if necessary (unsure how many are using this feature)
